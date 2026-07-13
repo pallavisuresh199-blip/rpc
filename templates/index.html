@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RPC Game</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>RPC Game</h1>
+        <h2>choosse ur move</h2>
+        <form action="/play" method="post">
+            <button type="submit" name="move" value="rock">Rock</button>
+            <button type="submit" name="move" value="paper">Paper</button>
+            <button type="submit" name="move" value="scissors">Scissors</button>
+        </form>
+
+        <div class="score">
+            <h3>Score</h3>
+            <p>Wins: {{ wins }}</p>
+            <p>Losses: {{ losses }}</p>
+            <p>Ties: {{ ties }}</p>
+        
+        </div>
+        <a href="reset">
+            Reset score
+        </a>
+
+
+</body>
+
+</html>

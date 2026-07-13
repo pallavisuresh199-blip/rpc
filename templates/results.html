@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Result</h1>
+        <h2>You Chose</h2>
+        <h3>{{ user_move }}</h3>
+        <h2>Computer Chose</h2>
+        <h3>{{ computer }}</h3>
+        <h1>Result</h1>
+        <div class="score">
+            <h3>Score Board</h3>
+            <p>Wins: {{ session.wins }}</p>
+            <p>Losses: {{ session.losses }}</p>
+            <p>Draws: {{ session.draws }}</p>
+        </div>
+        <a href="{{url_for('home')}}">Play Again</a>
+    </div>
+</body>
+</html>
